@@ -32,9 +32,9 @@ services:
         value: "7"
       - key: MAX_UPLOAD_MB
         value: "25"
-      # true re-enables the public demo@docmind.app / demo1234 login.
+      # Public demo login: demo@docmind.app / demo1234.
       - key: SEED_DEMO
-        value: "false"
+        value: "true"
       # Browser origin of the static site defined below.
       - key: CORS_ORIGINS
         fromService:
